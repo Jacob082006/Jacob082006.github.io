@@ -2,253 +2,632 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jacob Alexander Jose | Portfolio</title>
 
-    <title>Jacob Alexander Jose | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <style>
-        * {
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f6fb;
-            color: #1e293b;
-            line-height: 1.7;
-        }
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080e1d;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
 
-        header {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 85px 20px;
-        }
+html {
+    scroll-padding-top: 85px;
+}
 
-        header h1 {
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
+.container {
+    width: 88%;
+    max-width: 1100px;
+    margin: auto;
+}
 
-        header p {
-            color: #cbd5e1;
-        }
+/* Navigation */
 
-        nav {
-            background: #0f172a;
-            padding: 15px;
-            text-align: center;
-            position: sticky;
-            top: 0;
-        }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(8,14,29,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e293b;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 12px;
-            font-size: 14px;
-        }
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
 
-        nav a:hover {
-            color: #60a5fa;
-        }
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+    color: #60a5fa;
+}
 
-        section {
-            max-width: 950px;
-            margin: 35px auto;
-            padding: 30px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-        }
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
 
-        h2 {
-            color: #1d4ed8;
-            border-bottom: 2px solid #dbeafe;
-            padding-bottom: 10px;
-        }
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+}
 
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
+nav a:hover {
+    color: #60a5fa;
+}
 
-        .skills span {
-            background: #dbeafe;
-            color: #1e40af;
-            padding: 8px 15px;
-            border-radius: 20px;
-        }
+/* Hero */
 
-        .project {
-            background: #f1f5f9;
-            padding: 18px;
-            margin: 18px 0;
-            border-radius: 10px;
-        }
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background:
+      radial-gradient(ellipse at 80% 30%, #263c72 0%, transparent 45%),
+      #080e1d;
+}
 
-        .project h3 {
-            color: #1e40af;
-        }
+.hero-content {
+    padding: 90px 0;
+}
 
-        .contact a {
-            color: #2563eb;
-        }
+.intro {
+    color: #60a5fa;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
 
-        footer {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: #f8fafc;
+    letter-spacing: -2px;
+}
 
-        @media(max-width: 600px) {
-            header h1 {
-                font-size: 30px;
-            }
+.hero h1 span {
+    color: #60a5fa;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
+.hero h3 {
+    font-size: 20px;
+    color: #cbd5e1;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
 
-            section {
-                margin: 18px 12px;
-                padding: 20px;
-            }
-        }
-    </style>
+.hero p {
+    color: #94a3b8;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #3b82f6;
+    color: white;
+}
+
+.primary:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    border: 1px solid #475569;
+    color: #e2e8f0;
+}
+
+.secondary:hover {
+    border-color: #60a5fa;
+    color: #60a5fa;
+}
+
+/* Sections */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading .small {
+    color: #60a5fa;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #f8fafc;
+    margin-top: 8px;
+}
+
+.section-heading p {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+/* About */
+
+.about-box {
+    background: #111c31;
+    border: 1px solid #26364f;
+    border-radius: 14px;
+    padding: 30px;
+}
+
+.about-box p {
+    color: #aebbd0;
+    margin-bottom: 15px;
+}
+
+/* Skills */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background: #111c31;
+    border: 1px solid #26364f;
+    border-radius: 12px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.skill-card h3 {
+    color: #60a5fa;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #aebbd0;
+    font-size: 14px;
+}
+
+/* Projects */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: #111c31;
+    border: 1px solid #26364f;
+    border-radius: 13px;
+    padding: 26px;
+    transition: 0.3s;
+}
+
+.project-number {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.project-card h3 {
+    color: #f8fafc;
+    margin: 12px 0;
+    font-size: 20px;
+}
+
+.project-card p {
+    color: #aebbd0;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #1e3355;
+    color: #93c5fd;
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Education */
+
+.education-card {
+    background: #111c31;
+    border-left: 4px solid #3b82f6;
+    padding: 28px;
+    border-radius: 8px;
+}
+
+.education-card h3 {
+    color: #f8fafc;
+    margin-bottom: 8px;
+}
+
+.education-card p {
+    color: #aebbd0;
+}
+
+/* Contact */
+
+.contact-box {
+    background: linear-gradient(120deg, #172b50, #182447);
+    border: 1px solid #334c75;
+    padding: 40px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.contact-box h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact-box p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.contact-box a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media(max-width: 750px) {
+    .nav-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+}
+
+@media(max-width: 450px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .button {
+        margin-bottom: 12px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Jacob Alexander Jose</h1>
+<!-- Navigation -->
+
+<nav>
+    <div class="container nav-content">
+        <div class="logo">Jacob.dev</div>
+
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero -->
+
+<header class="hero">
+    <div class="container hero-content">
+
+        <div class="intro">Hello, welcome to my portfolio</div>
+
+        <h1>Hi, I'm Jacob<br>
+            <span>Alexander Jose.</span>
+        </h1>
+
         <h3>Computer Science Student | Cloud Computing</h3>
-        <p>
-            Interested in software development, cloud technologies
-            and building practical technology solutions.
-        </p>
-    </header>
-
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <section id="about">
-        <h2>About Me</h2>
 
         <p>
-            I am an Honours Bachelor of Computer Science student
-            at Sheridan College, specializing in Cloud Computing.
-            I enjoy exploring different areas of technology,
-            developing applications and understanding how
-            software systems work.
+            Passionate about technology, software development
+            and cloud computing. I enjoy turning ideas into
+            practical solutions while continuously expanding
+            my technical knowledge.
         </p>
 
-        <p>
-            I am continuously developing my technical knowledge
-            through academic projects and hands-on learning.
-            My interests include cloud computing, networking,
-            application development and problem-solving.
-        </p>
-    </section>
+        <a href="#projects" class="button primary">
+            Explore My Projects
+        </a>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
+        <a href="#contact" class="button secondary">
+            Get In Touch
+        </a>
 
-        <div class="skills">
-            <span>Java</span>
-            <span>Python</span>
-            <span>JavaScript</span>
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>React</span>
-            <span>SQL</span>
-            <span>MongoDB</span>
-            <span>AWS Fundamentals</span>
-            <span>Networking</span>
-            <span>Linux</span>
-            <span>Docker</span>
-            <span>GitHub</span>
+    </div>
+</header>
+
+<main>
+
+<!-- About -->
+
+<section id="about">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small">Get to know me</div>
+            <h2>About Me</h2>
         </div>
-    </section>
 
-    <section id="projects">
-        <h2>Academic Projects</h2>
-
-        <div class="project">
-            <h3>Evently – Event Management Application</h3>
+        <div class="about-box">
             <p>
-                Collaborated on a web-based event planning
-                and management platform designed to simplify
-                event organization. Achieved a final project
-                grade of 92.5%.
+                I am an Honours Bachelor of Computer Science
+                student at Sheridan College, specializing
+                in Cloud Computing.
             </p>
-            <p><strong>Technologies:</strong> C# and web development tools</p>
-        </div>
 
-        <div class="project">
-            <h3>Python Microservices Application</h3>
             <p>
-                Developed a microservices application consisting
-                of product, order and customer services.
-                Used Docker and Docker Compose to run and manage
-                the services.
+                I am passionate about exploring different
+                areas of technology, developing applications
+                and understanding how modern software systems
+                work.
             </p>
-            <p><strong>Technologies:</strong> Python, Docker, REST APIs</p>
-        </div>
 
-        <div class="project">
-            <h3>AWS Reservation System</h3>
             <p>
-                Worked on a serverless book and equipment
-                reservation application involving cloud services
-                and CRUD API functionality.
+                Through academic projects and hands-on learning,
+                I continue to strengthen my problem-solving,
+                programming and technical skills. I am
+                particularly interested in cloud technologies,
+                networking and application development.
             </p>
-            <p><strong>Technologies:</strong> AWS Lambda, DynamoDB,
-            CloudFormation, API concepts</p>
         </div>
-    </section>
 
-    <section id="education">
-        <h2>Education</h2>
+    </div>
+</section>
 
-        <h3>Sheridan College</h3>
-        <p>Honours Bachelor of Computer Science</p>
-        <p>Specialization: Cloud Computing</p>
-        <p>Currently pursuing undergraduate studies.</p>
-    </section>
+<!-- Skills -->
 
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
+<section id="skills">
+    <div class="container">
 
-        <p>
-            Email:
-            <a href="mailto:josjacob@sheridancollege.ca">
-                josjacob@sheridancollege.ca
+        <div class="section-heading">
+            <div class="small">What I work with</div>
+            <h2>Technical Skills</h2>
+            <p>Technologies and tools I have worked with.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Java, Python, JavaScript, C#</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+                <p>HTML, CSS, React, REST APIs</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Cloud Computing</h3>
+                <p>AWS fundamentals, Lambda, DynamoDB</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Databases</h3>
+                <p>SQL, MongoDB, Database Design</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Networking & Systems</h3>
+                <p>Networking fundamentals, Linux, Operating Systems</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Development Tools</h3>
+                <p>GitHub, VS Code, IntelliJ, Docker</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small">What I've built</div>
+            <h2>Featured Projects</h2>
+            <p>A selection of my academic and practical work.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 01</div>
+                <h3>Evently</h3>
+                <p>
+                    A web-based event planning and management
+                    platform designed to simplify the organization
+                    of events. Completed as an academic project
+                    with a final grade of 92.5%.
+                </p>
+                <div class="tags">
+                    <span>C#</span>
+                    <span>Web Development</span>
+                    <span>Team Project</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 02</div>
+                <h3>Python Microservices</h3>
+                <p>
+                    Developed a multi-service application
+                    consisting of product, order and customer
+                    services. Used containerization to manage
+                    and run the application.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Docker</span>
+                    <span>REST APIs</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 03</div>
+                <h3>AWS Reservation System</h3>
+                <p>
+                    Developed a serverless book and equipment
+                    reservation API with CRUD functionality
+                    and cloud-based data storage.
+                </p>
+                <div class="tags">
+                    <span>AWS Lambda</span>
+                    <span>DynamoDB</span>
+                    <span>CloudFormation</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Education -->
+
+<section id="education">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small">My academic background</div>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+            <h3>Sheridan College</h3>
+            <p>Honours Bachelor of Computer Science</p>
+            <p>Specialization: Cloud Computing</p>
+            <p>Currently pursuing undergraduate studies.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+    <div class="container">
+
+        <div class="contact-box">
+            <h2>Let's Connect</h2>
+
+            <p>
+                Interested in technology, collaboration
+                or discussing new opportunities?
+                Feel free to get in touch.
+            </p>
+
+            <a class="button primary"
+               href="mailto:YOUR_EMAIL@example.com">
+                Email Me
             </a>
-        </p>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/Jacob082006">
-                github.com/Jacob082006
+            <a class="button secondary"
+               href="https://github.com/Jacob082006"
+               target="_blank">
+                GitHub Profile
             </a>
-        </p>
-    </section>
+        </div>
 
-    <footer>
-        <p>© 2026 Jacob Alexander Jose | Personal Portfolio</p>
-    </footer>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Jacob Alexander Jose | Designed and Developed by Jacob</p>
+</footer>
 
 </body>
 </html>
+
