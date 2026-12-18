@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jacob Alexander Jose | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        nav {
+            background: #0f172a;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        section {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #1d4ed8;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 10px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+
+        .project {
+            background: #f1f5f9;
+            padding: 18px;
+            margin: 18px 0;
+            border-radius: 10px;
+        }
+
+        .project h3 {
+            color: #1e40af;
+        }
+
+        .contact a {
+            color: #2563eb;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                margin: 18px 12px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Jacob Alexander Jose</h1>
+        <h3>Computer Science Student | Cloud Computing</h3>
+        <p>
+            Interested in software development, cloud technologies
+            and building practical technology solutions.
+        </p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am an Honours Bachelor of Computer Science student
+            at Sheridan College, specializing in Cloud Computing.
+            I enjoy exploring different areas of technology,
+            developing applications and understanding how
+            software systems work.
+        </p>
+
+        <p>
+            I am continuously developing my technical knowledge
+            through academic projects and hands-on learning.
+            My interests include cloud computing, networking,
+            application development and problem-solving.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span>Java</span>
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>React</span>
+            <span>SQL</span>
+            <span>MongoDB</span>
+            <span>AWS Fundamentals</span>
+            <span>Networking</span>
+            <span>Linux</span>
+            <span>Docker</span>
+            <span>GitHub</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Academic Projects</h2>
+
+        <div class="project">
+            <h3>Evently – Event Management Application</h3>
+            <p>
+                Collaborated on a web-based event planning
+                and management platform designed to simplify
+                event organization. Achieved a final project
+                grade of 92.5%.
+            </p>
+            <p><strong>Technologies:</strong> C# and web development tools</p>
+        </div>
+
+        <div class="project">
+            <h3>Python Microservices Application</h3>
+            <p>
+                Developed a microservices application consisting
+                of product, order and customer services.
+                Used Docker and Docker Compose to run and manage
+                the services.
+            </p>
+            <p><strong>Technologies:</strong> Python, Docker, REST APIs</p>
+        </div>
+
+        <div class="project">
+            <h3>AWS Reservation System</h3>
+            <p>
+                Worked on a serverless book and equipment
+                reservation application involving cloud services
+                and CRUD API functionality.
+            </p>
+            <p><strong>Technologies:</strong> AWS Lambda, DynamoDB,
+            CloudFormation, API concepts</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <h3>Sheridan College</h3>
+        <p>Honours Bachelor of Computer Science</p>
+        <p>Specialization: Cloud Computing</p>
+        <p>Currently pursuing undergraduate studies.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            Email:
+            <a href="mailto:josjacob@sheridancollege.ca">
+                josjacob@sheridancollege.ca
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/Jacob082006">
+                github.com/Jacob082006
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Jacob Alexander Jose | Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
